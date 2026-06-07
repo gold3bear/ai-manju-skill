@@ -1,0 +1,14 @@
+﻿.DS_Store
+Thumbs.db
+*.log
+*.tmp
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+ai_manju/knowledge/archive/
+*.mp3
+*.mp4
+*.wav
